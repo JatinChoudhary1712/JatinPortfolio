@@ -80,7 +80,7 @@ const Chatbot: React.FC = () => {
   }
 
   return (
-    <div className="fixed bottom-4 right-4 bg-white border border-gray-300 shadow-lg rounded-lg w-80 p-4">
+    <div className="fixed bottom-4 right-4 bg-white dark:bg-slate-800 border border-gray-300 dark:border-slate-700 shadow-lg dark:shadow-cyan-500/10 rounded-lg w-80 p-4">
       <div className="flex items-center justify-between mb-4">
         <h1 className="text-xl font-bold flex items-center gap-2 group">
           <div className="relative">
@@ -99,7 +99,7 @@ const Chatbot: React.FC = () => {
         </h1>
         <button
           onClick={() => setIsVisible(false)}
-          className="p-2 hover:bg-gray-100 rounded-full transition-all duration-300 hover:rotate-90"
+          className="p-2 hover:bg-gray-100 dark:hover:bg-slate-700 dark:text-slate-300 rounded-full transition-all duration-300 hover:rotate-90"
         >
           <X size={20} />
         </button>
@@ -109,7 +109,7 @@ const Chatbot: React.FC = () => {
           <div
             key={index}
             className={`mb-2 ${
-              msg.sender !== 'User' ? 'text-black' : 'text-gray-800'
+              msg.sender !== 'User' ? 'text-black dark:text-cyan-300' : 'text-gray-800 dark:text-slate-200'
             }`}
           >
             <strong>{msg.sender}:</strong> {msg.text}
@@ -119,7 +119,7 @@ const Chatbot: React.FC = () => {
       <div className="flex">
         <input
           type="text"
-          className="border border-gray-300 rounded-l px-2 py-1 flex-grow"
+          className="border border-gray-300 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100 dark:placeholder-slate-500 rounded-l px-2 py-1 flex-grow focus:outline-none focus:ring-1 focus:ring-cyan-500"
           placeholder="Type your message..."
           value={userMessage}
           onChange={(e) => setUserMessage(e.target.value)}
@@ -129,8 +129,8 @@ const Chatbot: React.FC = () => {
             }
           }}
         />
-        <button 
-          className="bg-black text-white px-4 py-1 rounded-r"
+        <button
+          className="bg-black dark:bg-gradient-to-r dark:from-cyan-500 dark:to-blue-600 text-white px-4 py-1 rounded-r hover:opacity-90 transition-opacity"
           onClick={handleSend}
         >
           Send
