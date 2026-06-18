@@ -5,10 +5,21 @@
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Jatin Portfolio</title>
-    <script type="module" crossorigin src="/JatinPortfolio/assets/index-D5_h-CDy.js"></script>
-    <link rel="stylesheet" crossorigin href="/JatinPortfolio/assets/index-Cs0kp7zG.css">
+    <script>
+      // Apply theme before paint to avoid a flash. Defaults to dark.
+      (function () {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/JatinPortfolio/assets/index-cP_KQB3U.js"></script>
+    <link rel="stylesheet" crossorigin href="/JatinPortfolio/assets/index-B8AhqGm5.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"></div>
   </body>
 </html>
