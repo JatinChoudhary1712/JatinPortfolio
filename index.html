@@ -2,24 +2,142 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jatin Portfolio</title>
-    <script>
-      // Apply theme before paint to avoid a flash. Defaults to dark.
-      (function () {
-        var saved = localStorage.getItem('theme');
-        if (saved === 'light') {
-          document.documentElement.classList.remove('dark');
-        } else {
-          document.documentElement.classList.add('dark');
-        }
-      })();
-    </script>
-    <script type="module" crossorigin src="/JatinPortfolio/assets/index-cP_KQB3U.js"></script>
-    <link rel="stylesheet" crossorigin href="/JatinPortfolio/assets/index-B8AhqGm5.css">
+    <title>Jatin Choudhary | Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
-    <div id="root"></div>
+    <div class="container">
+      <!-- Banner -->
+      <div class="banner">
+        <img id="bannerImage" src="gif/japan.gif" alt="Banner" />
+      </div>
+
+      <div class="hero">
+        <div class="profile">
+          <img
+            src="https://avatars.githubusercontent.com/u/159408843?v=4"
+            alt="Jatin"
+          />
+        </div>
+
+        <div class="hero-info">
+          <h1>Jatin Choudhary</h1>
+          <h3>AI Engineer • Product Manager</h3>
+          <p>Python • GenAI • RAG • Computer Vision • FastAPI • LangChain</p>
+
+          <div class="buttons">
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Resume</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+      </div>
+      <!-- About -->
+      <section>
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about">
+          <div class="card">
+            <h3>Who Am I?</h3>
+
+            <br />
+
+            <p>
+              I'm an AI Engineer passionate about Generative AI,
+              Retrieval-Augmented Generation (RAG), Computer Vision, LLMs, and
+              scalable AI products. I enjoy building intelligent systems that
+              solve real-world business problems.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Experience</h3>
+
+            <br />
+
+            <p>
+              • AI Engineer
+              <br /><br />
+              • Product Manager
+              <br /><br />
+              • FastAPI & Python Developer
+              <br /><br />
+              • OCR & Document AI
+              <br /><br />
+              • Computer Vision Projects
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section>
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills">
+          <div class="skill">Python</div>
+          <div class="skill">OpenCV</div>
+          <div class="skill">FastAPI</div>
+          <div class="skill">LangChain</div>
+          <div class="skill">RAG</div>
+          <div class="skill">LLMs</div>
+          <div class="skill">Docker</div>
+          <div class="skill">PostgreSQL</div>
+          <div class="skill">Git</div>
+          <div class="skill">Machine Learning</div>
+          <div class="skill">Computer Vision</div>
+          <div class="skill">GenAI</div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section>
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="projects">
+          <div class="project">
+            <img src="project1.jpg" alt="Project 1" />
+
+            <div class="project-content">
+              <h3>AI Invoice Management</h3>
+
+              <p>OCR + FastAPI + Gemini + PostgreSQL</p>
+            </div>
+          </div>
+
+          <div class="project">
+            <img src="project2.jpg" alt="Project 2" />
+
+            <div class="project-content">
+              <h3>Digital Human Assistant</h3>
+
+              <p>Whisper + MuseTalk + Kokoro + RAG</p>
+            </div>
+          </div>
+
+          <div class="project">
+            <img src="project3.jpg" alt="Project 3" />
+
+            <div class="project-content">
+              <h3>Rajasthan AI Portal</h3>
+
+              <p>Eligibility Checker + AI Chatbot + RAG</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer>© 2026 Jatin Choudhary • AI Engineer</footer>
+    </div>
+
+    <script src="script.js"></script>
   </body>
 </html>
