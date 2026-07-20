@@ -1,4 +1,4 @@
-const banners = ["gif/cyber punk.gif"];
+const banners = ["gif/scenery.gif"];
 
 const banner = document.getElementById("bannerImage");
 
