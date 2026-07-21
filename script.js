@@ -1,4 +1,4 @@
-const banners = ["gif/scenery.gif"];
+const banners = ["gif/japan.gif"];
 
 const banner = document.getElementById("bannerImage");
 
@@ -21,3 +21,20 @@ banner.src = banners[randomIndex];
 
 // Save last banner
 localStorage.setItem("lastBanner", randomIndex);
+
+// Scroll reveal animations
+const revealEls = document.querySelectorAll(".reveal");
+
+const revealObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.15 }
+);
+
+revealEls.forEach((el) => revealObserver.observe(el));
