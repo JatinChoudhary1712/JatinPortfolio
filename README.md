@@ -1,20 +1,33 @@
-# Jatin Choudhary Portfolio
+# JatinPortfolio
 
-A responsive personal portfolio website showcasing Jatin Choudhary, skills, featured projects, and contact information.
+A project maintained in the JatinChoudhary1712 GitHub organization.
 
-## Features
+## Tech stack
 
-- About and skills sections
-- Featured projects showcase
-- Responsive HTML, CSS, and JavaScript interface
-- Lightweight static deployment
+CSS,HTML JavaScript
 
-## Run locally
+## Getting started
 
-Open `index.html` directly in a browser, or serve the repository with any local static server:
+Serve the static site locally:
 
 ```bash
 python3 -m http.server 8080
 ```
 
-Then open `http://localhost:8080`.
+Open `http://localhost:8080`.
+
+## Repository contents
+
+Key files and directories at the repository root:
+
+```
+README.md,gif index.html,script.js style.css
+```
+
+## Contributing
+
+Issues and pull requests are welcome. Keep changes focused and document any new setup requirements or environment variables.
+
+## License
+
+License terms may be defined by this repository. Review the repository files or contact the maintainer if no license is present.
